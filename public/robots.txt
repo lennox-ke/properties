@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Sitemap: https://afribay-enterprise.com/sitemap.xml
+
+# Afribay Enterprise - Kenya Real Estate Platform
+# Optimized for search engines
